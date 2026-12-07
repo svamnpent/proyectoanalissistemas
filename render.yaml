@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: phantom-web-app
+    name: tekcorp-web-app
     env: docker
     plan: free
     region: oregon

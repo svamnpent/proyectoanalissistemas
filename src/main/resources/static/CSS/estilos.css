@@ -32,14 +32,14 @@ body {
     color: #ff0000;
 }
 
-.input-busqueda-phantom {
+.input-busqueda-tekcorp {
     background-color: #ffffff !important;
     border: 1px solid #444444 !important;
     color: #000000 !important;
     width: 250px;
 }
 
-.resultados-busqueda-phantom {
+.resultados-busqueda-tekcorp {
     z-index: 1050;
     background-color: #1a1a1a !important;
     border: 1px solid #dc3545 !important;
@@ -48,7 +48,7 @@ body {
     left: 0;
 }
 
-.resultados-busqueda-phantom .text-white {
+.resultados-busqueda-tekcorp .text-white {
     color: #ffffff !important;
 }
 
