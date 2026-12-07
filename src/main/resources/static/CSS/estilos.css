@@ -1,6 +1,55 @@
+/* PALETA TEKCORP */
+:root {
+    --tekcorp-navy: #0f294a;
+    --tekcorp-dark: #050b14;
+    --tekcorp-blue: #0284c7;
+    --tekcorp-blue-hover: #0369a1;
+    --tekcorp-cyan: #38bdf8;
+    --tekcorp-accent: #0ea5e9;
+}
+
+.text-primary {
+    color: var(--tekcorp-blue) !important;
+}
+
+.bg-dark .text-primary,
+footer .text-primary,
+.modal-content.bg-dark .text-primary {
+    color: var(--tekcorp-cyan) !important;
+}
+
+.bg-primary {
+    background-color: var(--tekcorp-blue) !important;
+}
+
+.btn-primary {
+    background-color: var(--tekcorp-blue) !important;
+    border-color: var(--tekcorp-blue) !important;
+    color: #ffffff !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--tekcorp-blue-hover) !important;
+    border-color: var(--tekcorp-blue-hover) !important;
+    color: #ffffff !important;
+}
+
+.btn-outline-primary {
+    color: var(--tekcorp-cyan) !important;
+    border-color: var(--tekcorp-accent) !important;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+    background-color: var(--tekcorp-blue) !important;
+    border-color: var(--tekcorp-blue) !important;
+    color: #ffffff !important;
+}
+
 /* CAROUSEL */
 .carousel-item {
-    background: radial-gradient(circle, #1a0b3d 0%, #000000 100%);
+    background: radial-gradient(circle, #0f294a 0%, #050b14 100%);
 }
 
 .carousel-item img {
@@ -29,7 +78,7 @@ body {
 }
 
 .navbar .bi:hover {
-    color: #ff0000;
+    color: #38bdf8;
 }
 
 .input-busqueda-tekcorp {
@@ -41,8 +90,8 @@ body {
 
 .resultados-busqueda-tekcorp {
     z-index: 1050;
-    background-color: #1a1a1a !important;
-    border: 1px solid #dc3545 !important;
+    background-color: #0f172a !important;
+    border: 1px solid #0ea5e9 !important;
     max-height: 400px;
     overflow-y: auto;
     left: 0;
@@ -72,7 +121,7 @@ footer a {
 }
 
 footer a:hover {
-    color: #ff0000 !important;
+    color: #38bdf8 !important;
 }
 
 footer .bi-facebook:hover { color: #1877f2 !important; }
@@ -81,7 +130,7 @@ footer .bi-tiktok:hover { color: #00f2ea !important; }
 
 
 footer {
-    background: linear-gradient(180deg, #000000 0%, #0a0a0a 100%);
+    background: linear-gradient(180deg, #050b14 0%, #0b1324 100%);
 }
 
 /* LINKS */
@@ -92,7 +141,7 @@ footer {
 }
 
 .footer-link:hover {
-    color: #ff0000;
+    color: #38bdf8;
     padding-left: 5px;
 }
 
@@ -120,7 +169,7 @@ footer input::placeholder {
 
 footer input:focus {
     outline: none;
-    box-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+    box-shadow: 0 0 10px rgba(14, 165, 233, 0.5);
 }
 
 /* BOTÓN */
@@ -140,7 +189,7 @@ footer hr {
 
 
 footer h4, footer h6 {
-    text-shadow: 0 0 8px rgba(255, 0, 0, 0.6);
+    text-shadow: 0 0 8px rgba(14, 165, 233, 0.55);
 }
 
 /*  PROMOCIONES  */
@@ -224,9 +273,9 @@ footer h4, footer h6 {
 }
 
 #registro-main .form-control:focus {
-    background-color: #000 !important;
+    background-color: #050b14 !important;
     box-shadow: none;
-    border-color: #dc3545 !important;
+    border-color: #0ea5e9 !important;
 }
 #registro-main .form-control {
     margin-bottom: 0;
@@ -263,14 +312,14 @@ footer h4, footer h6 {
 }
 .btn-eliminar:hover { color: #8b0000; }
 .btn-comprar {
-    background: #1a0b3d;
+    background: #0f294a;
     color: #fff;
     font-weight: 700;
     border-radius: 10px;
     letter-spacing: 0.5px;
     transition: background .2s;
 }
-.btn-comprar:hover { background: #cc0000; color: #fff; }
+.btn-comprar:hover { background: #0284c7; color: #fff; }
 .empty-cart { text-align: center; padding: 80px 20px; color: #888; }
 .empty-cart i { font-size: 72px; }
 
@@ -311,7 +360,7 @@ footer h4, footer h6 {
     font-size: 11px;
     letter-spacing: 1px;
     text-transform: uppercase;
-    background: #1a0b3d;
+    background: #0f294a;
     color: #fff;
     padding: 3px 10px;
     border-radius: 20px;
@@ -332,7 +381,7 @@ footer h4, footer h6 {
     margin-bottom: 15px;
 }
 .btn-add {
-    background: #1a0b3d;
+    background: #0f294a;
     color: #fff;
     border: none;
     border-radius: 8px;
@@ -345,7 +394,7 @@ footer h4, footer h6 {
     margin-top: auto;
 }
 .btn-add:hover {
-    background: #cc0000;
+    background: #0284c7;
     color: white;
 }
 
@@ -361,21 +410,21 @@ footer h4, footer h6 {
 }
 .btn-seguir {
     background: #fff;
-    border: 2px solid #1a0b3d;
-    color: #1a0b3d;
+    border: 2px solid #0f294a;
+    color: #0f294a;
     font-weight: 600;
     border-radius: 30px;
     transition: all .2s;
 }
-.btn-seguir:hover { background: #1a0b3d; color: #fff; }
+.btn-seguir:hover { background: #0f294a; color: #fff; }
 .btn-ir-carro {
-    background: #1a0b3d;
+    background: #0f294a;
     color: #fff !important;
     font-weight: 700;
     border-radius: 30px;
     transition: background 0.2s;
 }
-.btn-ir-carro:hover { background: #cc0000; }
+.btn-ir-carro:hover { background: #0284c7; }
 
 /*  PAGO-EXITOSO */
 .success-icon {
@@ -396,11 +445,11 @@ footer h4, footer h6 {
     margin: 0 auto;
 }
 .btn-volver {
-    background: #1a0b3d;
+    background: #0f294a;
     color: #fff;
     border-radius: 30px;
     font-weight: 700;
     padding: 12px 40px;
     transition: background .2s;
 }
-.btn-volver:hover { background: #cc0000; color: #fff; }
+.btn-volver:hover { background: #0284c7; color: #fff; }

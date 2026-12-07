@@ -47,7 +47,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 th.dataset.order = currentOrder;
                 const activeIcon = th.querySelector('.sort-icon');
                 if(activeIcon) {
-                    activeIcon.className = currentOrder === 'asc' ? 'bi bi-arrow-up sort-icon text-danger' : 'bi bi-arrow-down sort-icon text-danger';
+                    activeIcon.className = currentOrder === 'asc' ? 'bi bi-arrow-up sort-icon text-primary' : 'bi bi-arrow-down sort-icon text-primary';
                 }
                 sortTable(index, isNumeric, currentOrder, th);
             });
@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const firstHeader = headers[0];
             firstHeader.dataset.order = 'desc';
             const icon = firstHeader.querySelector('.sort-icon');
-            if(icon) icon.className = 'bi bi-arrow-down sort-icon text-danger';
+            if(icon) icon.className = 'bi bi-arrow-down sort-icon text-primary';
             sortTable(0, firstHeader.dataset.type === 'number', 'desc', firstHeader);
         }
     };

@@ -53,7 +53,7 @@
                                          style="width: 40px; height: 40px; object-fit: contain;" class="bg-white rounded p-1">
                                     <div class="ms-3">
                                         <div class="text-white small fw-bold">${p.nombre}</div>
-                                        <div class="text-danger small fw-bold">S/ ${p.precio.toFixed(2)}</div>
+                                        <div class="text-primary small fw-bold">S/ ${p.precio.toFixed(2)}</div>
                                     </div>
                                 `;
 

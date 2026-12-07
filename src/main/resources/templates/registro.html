@@ -42,7 +42,7 @@
                 </a>
                 <a href="#" class="text-white fs-4 position-relative">
                     <i class="bi bi-cart3"></i>
-                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-primary"
                           style="font-size: 0.6rem;"
                           th:text="${carritoCount}">0</span>
                 </a>
@@ -51,7 +51,7 @@
     </div>
 </nav>
 
-<main id="registro-main" class="flex-grow-1 d-flex align-items-center py-5" style="background: radial-gradient(circle, #1a0b3d 0%, #000000 100%);">
+<main id="registro-main" class="flex-grow-1 d-flex align-items-center py-5" style="background: radial-gradient(circle, #0f294a 0%, #050b14 100%);">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-md-10 col-lg-8">
@@ -67,7 +67,7 @@
                         <!-- FORMULARIO -->
                         <div class="col-md-7 bg-dark text-white">
                             <div class="p-4 p-md-5">
-                                <h4 class="fw-bold text-danger mb-1">
+                                <h4 class="fw-bold text-primary mb-1">
                                     <i class="bi bi-person-plus me-2"></i>Crear Cuenta
                                 </h4>
                                 <p class="text-secondary small mb-4">Únete a la comunidad Tekcorp</p>
@@ -156,7 +156,7 @@
                                         <input class="form-check-input" type="checkbox" required>
                                         <label class="form-check-label small text-secondary">
                                             Acepto los
-                                            <a href="#" class="text-danger text-decoration-none"
+                                            <a href="#" class="text-primary text-decoration-none"
                                                data-bs-toggle="modal" data-bs-target="#terminosModal">
                                                 Términos y Condiciones
                                             </a>
@@ -164,7 +164,7 @@
                                     </div>
 
                                     <!-- BOTÓN REGISTRO -->
-                                    <button type="submit" class="btn btn-danger w-100 fw-bold rounded-pill py-2">
+                                    <button type="submit" class="btn btn-primary w-100 fw-bold rounded-pill py-2">
                                         CREAR CUENTA
                                     </button>
 
@@ -184,30 +184,30 @@
     <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
         <div class="modal-content bg-dark text-white border-secondary">
             <div class="modal-header border-secondary">
-                <h5 class="modal-title fw-bold text-danger">
+                <h5 class="modal-title fw-bold text-primary">
                     <i class="bi bi-file-text me-2"></i>Términos y Condiciones
                 </h5>
                 <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
             </div>
             <div class="modal-body p-4">
-                <h6 class="text-danger fw-bold">1. Aceptación de términos</h6>
+                <h6 class="text-primary fw-bold">1. Aceptación de términos</h6>
                 <p class="text-secondary small">Al registrarte en Tekcorp, aceptas cumplir con estos términos y condiciones. Si no estás de acuerdo, no podrás usar nuestros servicios.</p>
-                <h6 class="text-danger fw-bold">2. Uso de la cuenta</h6>
+                <h6 class="text-primary fw-bold">2. Uso de la cuenta</h6>
                 <p class="text-secondary small">Eres responsable de mantener la confidencialidad de tu contraseña y de todas las actividades que ocurran bajo tu cuenta.</p>
-                <h6 class="text-danger fw-bold">3. Compras y pagos</h6>
+                <h6 class="text-primary fw-bold">3. Compras y pagos</h6>
                 <p class="text-secondary small">Todos los precios están en soles peruanos (S/). Tekcorp se reserva el derecho de modificar precios sin previo aviso.</p>
-                <h6 class="text-danger fw-bold">4. Envíos</h6>
+                <h6 class="text-primary fw-bold">4. Envíos</h6>
                 <p class="text-secondary small">Los envíos se realizan a todo el Perú. Los tiempos de entrega pueden variar según la ubicación del comprador.</p>
-                <h6 class="text-danger fw-bold">5. Devoluciones</h6>
+                <h6 class="text-primary fw-bold">5. Devoluciones</h6>
                 <p class="text-secondary small">Aceptamos devoluciones dentro de los 7 días posteriores a la compra, siempre que el producto esté en perfectas condiciones y con su empaque original.</p>
-                <h6 class="text-danger fw-bold">6. Privacidad</h6>
+                <h6 class="text-primary fw-bold">6. Privacidad</h6>
                 <p class="text-secondary small">Tus datos personales serán tratados de acuerdo con nuestra política de privacidad y no serán compartidos con terceros sin tu consentimiento.</p>
-                <h6 class="text-danger fw-bold">7. Modificaciones</h6>
+                <h6 class="text-primary fw-bold">7. Modificaciones</h6>
                 <p class="text-secondary small">Tekcorp se reserva el derecho de modificar estos términos en cualquier momento. Se notificará a los usuarios sobre cambios importantes.</p>
             </div>
             <div class="modal-footer border-secondary">
                 <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button>
-                <button type="button" class="btn btn-danger fw-bold" data-bs-dismiss="modal">
+                <button type="button" class="btn btn-primary fw-bold" data-bs-dismiss="modal">
                     <i class="bi bi-check-circle me-2"></i>Aceptar
                 </button>
             </div>
@@ -220,17 +220,17 @@
      th:data-show="${registroExitoso}">
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content bg-dark text-white border-secondary">
-            <div class="modal-header bg-danger border-0">
+            <div class="modal-header bg-primary border-0">
                 <h5 class="modal-title fw-bold text-uppercase">
                     <i class="bi bi-check-circle me-2"></i>¡Cuenta Registrada!
                 </h5>
                 <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
             </div>
             <div class="modal-body p-4 text-center">
-                <i class="bi bi-person-check-fill text-danger mb-3" style="font-size: 3.5rem;"></i>
+                <i class="bi bi-person-check-fill text-primary mb-3" style="font-size: 3.5rem;"></i>
                 <h5 class="fw-bold mb-2">¡Cuenta Registrada!</h5>
                 <p class="text-secondary small mb-4">Tu cuenta ha sido creada exitosamente.</p>
-                <a th:href="@{/}" class="btn btn-danger w-100 fw-bold rounded-pill py-2">
+                <a th:href="@{/}" class="btn btn-primary w-100 fw-bold rounded-pill py-2">
                     <i class="bi bi-house me-2"></i>VOLVER AL INICIO
                 </a>
             </div>
@@ -243,7 +243,7 @@
     <div class="container">
         <div class="row gy-4">
             <div class="col-md-4">
-                <h4 class="fw-bold text-danger mb-3">TEKCORP</h4>
+                <h4 class="fw-bold text-primary mb-3">TEKCORP</h4>
                 <p class="text-secondary small">Tu tienda gamer de confianza en Perú. Consolas, videojuegos y accesorios al mejor precio.</p>
                 <div class="mt-3">
                     <a href="#" class="text-white me-3 fs-5 social-icon"><i class="bi bi-facebook"></i></a>
@@ -269,9 +269,9 @@
             </div>
             <div class="col-md-4">
                 <h6 class="fw-bold text-uppercase mb-3">Contacto</h6>
-                <p class="small text-secondary mb-2"><i class="bi bi-geo-alt-fill me-2 text-danger"></i> Lima, Perú</p>
-                <p class="small text-secondary mb-2"><i class="bi bi-envelope-fill me-2 text-danger"></i> soporte@tekcorp.pe</p>
-                <p class="small text-secondary mb-3"><i class="bi bi-telephone-fill me-2 text-danger"></i> +51 999 888 777</p>
+                <p class="small text-secondary mb-2"><i class="bi bi-geo-alt-fill me-2 text-primary"></i> Lima, Perú</p>
+                <p class="small text-secondary mb-2"><i class="bi bi-envelope-fill me-2 text-primary"></i> soporte@tekcorp.pe</p>
+                <p class="small text-secondary mb-3"><i class="bi bi-telephone-fill me-2 text-primary"></i> +51 999 888 777</p>
             </div>
         </div>
         <hr class="border-secondary my-4">
